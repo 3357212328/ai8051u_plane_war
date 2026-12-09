@@ -1,0 +1,12 @@
+/Objects/
+/Listings/
+build.log
+*.crf
+*.obj
+*.lst
+*.map
+*.lnp
+*.hex
+*.bak
+*.uvopt
+*.uvgui*
